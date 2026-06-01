@@ -1,297 +1,279 @@
-# Jira Clone - Full Stack Project Management
 
-A complete Jira-like project management system with FastAPI backend and React frontend, featuring JWT authentication, SQLAlchemy ORM, and SQLite database.
+# 🎯 AgileFlow - Tablero Ágil y Diagrama de Gantt
 
-## Tech Stack
+¡Bienvenido/a! Este es un proyecto completo de gestión de proyectos estilo Jira, ideal para aprender sobre desarrollo full stack. Está diseñado para que un programador junior pueda entenderlo y usar fácilmente.
 
-### Backend
-- **FastAPI** - Modern, fast (high-performance), web framework for building APIs
-- **SQLAlchemy** - SQL toolkit and Object Relational Mapper
-- **Pydantic** - Data validation using Python type annotations
-- **Alembic** - Lightweight database migration tool
-- **Python-JOSE** - JWT authentication implementation
-- **Passlib** - Password hashing library
-- **SQLite** - File-based SQL database
+## 📚 ¿Qué aprenderás aquí?
+- Cómo hacer un **backend** con FastAPI (una herramienta moderna y rápida para APIs)
+- Cómo hacer un **frontend** con React 19 y TypeScript (para interfaces de usuario bonitas y seguras)
+- Cómo conectar frontend y backend
+- Cómo usar bases de datos con SQLAlchemy
+- Cómo manejar autenticación (login seguro)
+- Cómo visualizar proyectos con un diagrama de Gantt
 
-### Frontend
-- **React 19** - Latest React version
-- **TypeScript** - Type-safe development
-- **Vite** - Lightning fast build tool
-- **Tailwind CSS** - Utility-first CSS framework
-- **Lucide React** - Beautiful icons
+---
 
-## Features
+## 🛠️ Stack Tecnológico (y para qué sirve cada cosa)
 
-✅ User Authentication with JWT tokens
-✅ User Management (Admin panel)
-✅ Project Management
-✅ Sprint Planning & Execution
-✅ Issue Tracking (Tasks, Stories, Bugs)
-✅ Kanban Board View
-✅ Backlog Management
-✅ Bug Tracking View
-✅ Audit Logging
-✅ Responsive Design
+### Backend (la parte que "maneja los datos" en el servidor)
+- **FastAPI**: Framework web super rápido para hacer APIs en Python
+- **SQLAlchemy**: Herramienta para interactuar con bases de datos sin escribir SQL manualmente (llamada ORM)
+- **Pydantic**: Valida los datos que entran y salen de la API (evita errores!)
+- **Alembic**: Herramienta para migrar bases de datos (cambiar la estructura sin perder datos)
+- **Python-JOSE**: Maneja la autenticación segura con tokens JWT
+- **Passlib**: Encripta las contraseñas de los usuarios (nunca guardarlas en texto plano!)
+- **SQLite**: Base de datos simple en un archivo (perfecta para desarrollo, no necesitas instalar nada extra!)
 
-## Quick Start (Ubuntu/Linux)
+### Frontend (la parte que ve el usuario en el navegador)
+- **React 19**: Librería para hacer interfaces de usuario componentizadas
+- **TypeScript**: Añade tipos a JavaScript para evitar errores
+- **Vite**: Herramienta para compilar y correr el frontend super rápido
+- **Tailwind CSS**: Framework de estilos para hacer interfaces bonitas sin escribir mucho CSS
+- **Lucide React**: Paquete de íconos bonitos y gratuitos
 
-### 1. Automatic Setup
+---
+
+## 🚀 Empezando (Paso a Paso para Todos los Sistemas Operativos)
+
+### 📋 Prerrequisitos (¡instala esto primero!)
+Antes de empezar, necesitas tener estas herramientas instaladas:
+1. **Python 3.9 o superior**: https://www.python.org/downloads/
+2. **Node.js 18 o superior**: https://nodejs.org/es/
+3. **npm**: Viene incluido con Node.js
+4. **Git**: Para descargar el código (opcional si ya tienes el código)
+
+### 💻 Paso 1: Clona o descarga el proyecto
+Si usas Git:
 ```bash
-# Make scripts executable
+git clone https://github.com/cuenta25/board.git
+cd board
+```
+Si no, simplemente descarga el ZIP del repositorio y extrae los archivos.
+
+---
+
+## 🐧 Instalación en Ubuntu/Linux
+
+### Opción 1: Script de instalación automática (más fácil!)
+```bash
+# Hacemos el script ejecutable
 chmod +x setup_ubuntu.sh startup.sh
 
-# Run setup (installs all dependencies)
+# Ejecutamos el setup (instala todas las dependencias automáticamente)
 ./setup_ubuntu.sh
 
-# Start the application
+# Iniciamos la aplicación
 ./startup.sh
 ```
 
-## Quick Start (Windows)
+### Opción 2: Instalación manual (para aprender)
+1. **Creamos un entorno virtual de Python**
+   - ¿Qué es un entorno virtual? Es un espacio aislado para instalar dependencias del proyecto, así no afectas a otros proyectos Python en tu máquina!
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate  # Activa el entorno virtual (verás (venv) al principio de la terminal)
+   ```
 
-### 1. Automatic Setup (Recommended)
-```batch
-# Run the setup script (installs all dependencies automatically)
-setup_windows.bat
+2. **Instalamos dependencias del backend**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-# Start the application
-startup.bat
+3. **Instalamos dependencias del frontend**
+   ```bash
+   cd frontend
+   npm install
+   cd ..  # Volvemos a la carpeta principal
+   ```
+
+4. **Inicializamos la base de datos con datos de ejemplo**
+   ```bash
+   python3 -m backend.init_db
+   ```
+
+5. **Iniciamos la aplicación**
+   ```bash
+   ./startup.sh  # O ejecuta backend y frontend por separado (ver sección "Desarrollo")
+   ```
+
+---
+
+## 🪟 Instalación en Windows
+
+### Opción 1: Script de instalación automática (más fácil!)
+1. Doble click en `setup_windows.bat`
+2. Doble click en `startup.bat`
+
+### Opción 2: Instalación manual
+1. **Creamos un entorno virtual**
+   ```batch
+   python -m venv venv
+   venv\Scripts\activate
+   ```
+
+2. **Instalamos dependencias del backend**
+   ```batch
+   pip install -r requirements.txt
+   ```
+
+3. **Instalamos dependencias del frontend**
+   ```batch
+   cd frontend
+   npm install
+   cd ..
+   ```
+
+4. **Inicializamos la base de datos**
+   ```batch
+   python -m backend.init_db
+   ```
+
+5. **Iniciamos la aplicación**
+   Doble click en `startup.bat`
+
+---
+
+## 🔑 Credenciales de Prueba (Para iniciar sesión!)
+¡Usa estas cuentas para probar todas las funcionalidades!
+
+| Correo | Contraseña | Rol | ¿Qué puede hacer? |
+|--------|------------|-----|--------------------|
+| `admin@empresa.com` | `admin123` | Administrador | Todo (gestionar usuarios, proyectos, etc.) |
+| `sofia.po@empresa.com` | `password123` | Product Owner | Priorizar tareas y gestionar backlog |
+| `mateo.dev@empresa.com` | `password123` | Desarrollador | Mover tareas por el tablero Kanban |
+| `valeria.qa@empresa.com` | `password123` | QA Lead | Reportar y seguir bugs |
+
+---
+
+## 📂 Estructura del Proyecto (¡Entiende cada archivo!)
+```
+board/
+├── backend/                 # Todo el código del servidor
+│   ├── __init__.py          # Indica que esta carpeta es un paquete Python
+│   ├── main.py              # Punto de entrada de la API (aquí empieza todo!)
+│   ├── database.py          # Configuración de la base de datos
+│   ├── models.py            # Define las tablas de la base de datos (como "User", "Issue")
+│   ├── schemas.py           # Define la estructura de los datos que enviamos/recibimos
+│   ├── security.py          # Lógica de login y encriptación de contraseñas
+│   ├── config.py            # Variables de configuración (cargadas del .env)
+│   ├── init_db.py           # Script para crear la base de datos y datos de ejemplo
+│   └── routers/             # Carpeta con todas las rutas de la API (endpoints)
+│       ├── auth.py          # Endpoints de login/registro
+│       ├── users.py         # Endpoints para gestionar usuarios
+│       ├── projects.py      # Endpoints para gestionar proyectos
+│       ├── sprints.py       # Endpoints para gestionar sprints
+│       ├── issues.py        # Endpoints para gestionar tareas (issues)
+│       ├── gantt.py         # Endpoints para el diagrama de Gantt
+│       └── audit.py         # Endpoints para ver el historial de cambios
+│
+├── frontend/                # Todo el código del navegador
+│   ├── src/
+│   │   ├── components/      # Componentes React reutilizables
+│   │   │   ├── LoginPage.tsx       # Página de login
+│   │   │   ├── Header.tsx          # Barra superior
+│   │   │   ├── Sidebar.tsx         # Menú lateral (con funcionalidad de plegado!)
+│   │   │   ├── KanbanBoard.tsx     # Tablero Kanban
+│   │   │   ├── BacklogView.tsx     # Vista de backlog
+│   │   │   ├── BugTrackingView.tsx # Vista para bugs
+│   │   │   ├── GanttChart.tsx      # Nuestro diagrama de Gantt!
+│   │   │   ├── AdminPanel.tsx      # Panel de administrador
+│   │   │   └── ...otros
+│   │   ├── App.tsx          # Componente principal de la app
+│   │   ├── api.ts           # Funciones para comunicarse con el backend
+│   │   ├── types.ts         # Tipos TypeScript (para que el código sea más seguro)
+│   │   └── main.tsx         # Punto de entrada del frontend
+│   ├── index.html           # HTML básico (donde se monta React)
+│   ├── package.json         # Dependencies y scripts del frontend
+│   └── vite.config.ts       # Configuración de Vite
+│
+├── alembic/                 # Migraciones de base de datos
+├── alembic.ini              # Configuración de Alembic
+├── requirements.txt         # Lista de dependencias del backend
+├── .env.example             # Ejemplo de variables de entorno
+├── setup_ubuntu.sh          # Script de setup para Ubuntu
+└── startup.sh               # Script para iniciar la app
 ```
 
-### 2. Manual Setup
+---
+
+## 👨💻 Desarrollo (¡Trabaja en el proyecto!)
+
+### Correr el backend separadamente
 ```bash
-# Create Python virtual environment
-python -m venv venv
-venv\Scripts\activate
+# Asegúrate de tener el entorno virtual activado!
+source venv/bin/activate  # En Ubuntu/Linux
+venv\Scripts\activate      # En Windows
 
-# Install Python dependencies
-pip install -r requirements.txt
-
-# Install frontend dependencies
-cd frontend
-npm install
-cd ..
-
-# Initialize database
-python -m backend.init_db
-
-# Start the application
-startup.bat
-```
-
-## Manual Installation & Setup
-
-### Prerequisites
-- **Python 3.9+** - For backend
-- **Node.js 18+** - For frontend
-- **npm or yarn** - Package manager
-
-### Backend Setup
-
-Create and activate a virtual environment:
-```bash
-# Windows
-python -m venv venv
-venv\Scripts\activate
-
-# Linux/Mac
-python3 -m venv venv
-source venv/bin/activate
-```
-
-Install Python dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-Initialize the database with sample data:
-```bash
-python -m backend.init_db
-```
-
-Start the backend server:
-```bash
 uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
 ```
+- API: `http://localhost:8000`
+- Documentación de la API (Swagger UI, ¡prueba los endpoints aquí!): `http://localhost:8000/docs`
 
-The backend API will be available at `http://localhost:8000`
-
-API Documentation:
-- Swagger UI: `http://localhost:8000/docs`
-- ReDoc: `http://localhost:8000/redoc`
-
-### Frontend Setup
-
-Install npm dependencies:
+### Correr el frontend separadamente
 ```bash
 cd frontend
-npm install
-```
-
-Start the development server:
-```bash
 npm run dev
 ```
+- Frontend: `http://localhost:3000`
 
-The frontend will be available at `http://localhost:3000`
+---
 
-## Default Credentials
-
-You can use these pre-configured users to log in:
-
-| Email | Password | Role |
-|-------|----------|------|
-| admin@empresa.com | admin123 | Admin |
-| sofia.po@empresa.com | password123 | Product Owner |
-| mateo.dev@empresa.com | password123 | Developer |
-| valeria.qa@empresa.com | password123 | QA Lead |
-
-## Project Structure
-
-```
-jira/
-├── backend/
-│   ├── __init__.py
-│   ├── main.py              # FastAPI app entry point
-│   ├── database.py          # Database configuration
-│   ├── models.py            # SQLAlchemy models
-│   ├── schemas.py           # Pydantic schemas
-│   ├── security.py          # JWT and password handling
-│   ├── config.py            # Configuration settings
-│   ├── init_db.py           # Database initialization
-│   └── routers/
-│       ├── __init__.py
-│       ├── auth.py          # Authentication endpoints
-│       ├── users.py         # User management endpoints
-│       ├── projects.py      # Project management endpoints
-│       ├── sprints.py       # Sprint management endpoints
-│       ├── issues.py        # Issue management endpoints
-│       └── audit.py         # Audit log endpoints
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── LoginPage.tsx    # Login screen
-│   │   │   ├── Header.tsx       # Top navigation
-│   │   │   ├── Sidebar.tsx      # Side menu
-│   │   │   ├── KanbanBoard.tsx  # Kanban view
-│   │   │   ├── BacklogView.tsx  # Backlog view
-│   │   │   ├── BugTrackingView.tsx
-│   │   │   ├── AdminPanel.tsx
-│   │   │   ├── IssueDetailModal.tsx
-│   │   │   └── CreateIssueModal.tsx
-│   │   ├── App.tsx              # Main app component
-│   │   ├── api.ts               # API client
-│   │   ├── types.ts             # TypeScript types
-│   │   ├── data.ts              # Sample data (legacy)
-│   │   ├── main.tsx             # App entry
-│   │   └── index.css
-│   ├── index.html
-│   ├── package.json
-│   ├── tsconfig.json
-│   └── vite.config.ts
-├── alembic/                 # Database migrations
-├── alembic.ini
-├── requirements.txt
-├── .env
-├── .env.example
-├── setup_ubuntu.sh          # Ubuntu setup script
-├── startup.sh               # Linux startup script
-├── setup_windows.bat       # Windows setup script
-├── startup.bat              # Windows startup script
-├── prompt.md                # Complete prompt to reproduce
-└── README.md
-```
-
-## API Endpoints
-
-### Authentication
-- `POST /api/auth/register` - Register new user
-- `POST /api/auth/login` - User login (returns JWT token)
-- `GET /api/auth/me` - Get current user info
-
-### Users
-- `GET /api/users` - List all users
-- `GET /api/users/{id}` - Get user by ID
-- `POST /api/users` - Create new user
-- `DELETE /api/users/{id}` - Delete user
-
-### Projects
-- `GET /api/projects` - List all projects
-- `GET /api/projects/{id}` - Get project by ID
-- `POST /api/projects` - Create new project
-- `DELETE /api/projects/{id}` - Delete project
-
-### Sprints
-- `GET /api/sprints` - List sprints (filter by project_id)
-- `GET /api/sprints/{id}` - Get sprint by ID
-- `POST /api/sprints` - Create new sprint
-- `PUT /api/sprints/{id}` - Update sprint
-- `DELETE /api/sprints/{id}` - Delete sprint
-
-### Issues
-- `GET /api/issues` - List issues (filter by project_id, sprint_id)
-- `GET /api/issues/{id}` - Get issue by ID
-- `POST /api/issues` - Create new issue
-- `PUT /api/issues/{id}` - Update issue
-- `DELETE /api/issues/{id}` - Delete issue
-
-### Audit Logs
-- `GET /api/audit` - List all audit logs
-- `POST /api/audit` - Create audit log
-
-## Environment Variables
-
-Copy `.env.example` to `.env` and adjust values:
-
+## 🔧 Variables de Entorno
+Crea un archivo llamado `.env` en la carpeta principal (usa `.env.example` como plantilla):
 ```env
-# Backend Configuration
-SECRET_KEY=your-super-secret-key-change-this-in-production
+# Clave secreta para JWT (cámbiala en producción!)
+SECRET_KEY=tu-clave-secreta-super-segura-aqui
+# URL de la base de datos
 DATABASE_URL=sqlite:///./jira.db
-
-# Frontend Configuration
+# URL del backend para el frontend
 VITE_API_URL=http://localhost:8000/api
 ```
 
-## Development
+---
 
-### Backend Development
-The backend uses `uvicorn` with auto-reload. Any changes to Python files will automatically reload the server.
+## ✅ Funcionalidades del Proyecto
+- 🔐 Autenticación segura con JWT
+- 👥 Gestión de usuarios
+- 📊 Gestión de proyectos
+- 🏃 Gestión de Sprints
+- 📝 Trackeo de tareas (User Stories, Tareas, Bugs)
+- 🎯 Tablero Kanban visual
+- 📋 Backlog organizado
+- 🐛 Vista especial para bugs
+- 📅 Diagrama de Gantt para planificar proyectos
+- 📜 Historial de cambios (audit log)
+- 📱 Diseño responsive (se ve bien en teléfonos!)
 
-### Frontend Development
-The frontend uses Vite with Hot Module Replacement (HMR). Changes to React components will update instantly in the browser.
+---
 
-### Database Migrations (Alembic)
-To create a new migration after changing models:
+## 💡 Tips para Programadores Junior
+
+### Errores Comunes y Cómo Solucionarlos
+1. **"No se encuentra el comando python/python3"**: Asegúrate de que Python esté en el PATH de tu sistema.
+2. **"No se encuentra el módulo XYZ"**: Asegúrate de que el entorno virtual está activado y de que has ejecutado `pip install -r requirements.txt`.
+3. **"Error al conectar con la API"**: Asegúrate de que el backend está corriendo en `http://localhost:8000`.
+4. **El frontend no se abre**: Asegúrate de que el puerto 3000 está libre.
+
+### ¿Por dónde empiezo a explorar el código?
+1. **Backend**: Empieza por `backend/main.py` (aquí se define la app FastAPI) y `backend/models.py` (verás todas las tablas de la BD).
+2. **Frontend**: Empieza por `frontend/src/App.tsx` (componente principal) y `frontend/src/components/` (verás todas las pantallas).
+
+---
+
+## ⬆️ Subir cambios a GitHub
+Si haces cambios y quieres guardarlos en tu repositorio:
 ```bash
-alembic revision --autogenerate -m "description of changes"
-alembic upgrade head
+git add .
+git commit -m "Describe lo que cambiaste aquí"
+git push origin main
 ```
 
-## Production Deployment
+---
 
-### Backend
-```bash
-pip install -r requirements.txt
-python -m backend.init_db
-uvicorn backend.main:app --host 0.0.0.0 --port 8000
-```
+## 🤝 Contribuciones
+¡Este proyecto es para aprender! Si tienes ideas o encuentras errores, ¡siéntete libre de abrir un issue o un pull request!
 
-### Frontend
-```bash
-cd frontend
-npm run build
-npm run preview
-```
+---
 
-## Security Notes
-
-- Never commit `.env` with real secrets to version control
-- Change the `SECRET_KEY` in production
-- Use HTTPS in production
-- Consider using a more robust database (PostgreSQL, MySQL) in production
-- Implement proper rate limiting
-- Add input validation and sanitization
-
-## License
-
-MIT
+## 📄 Licencia
+MIT License (usa el código para lo que quieras!)
