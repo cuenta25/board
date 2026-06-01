@@ -36,6 +36,7 @@ export default function App() {
   const [selectedIssue, setSelectedIssue] = useState<Issue | null>(null);
   const [isCreateModalOpen, setIsCreateModalOpen] = useState(false);
   const [adminMode, setAdminMode] = useState(true);
+  const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(true);
 
   // Check for existing authentication on load
   useEffect(() => {
@@ -369,6 +370,8 @@ export default function App() {
           setActiveTab={setActiveTab}
           currentUser={currentUser}
           onOpenCreateModal={() => setIsCreateModalOpen(true)}
+          isCollapsed={isSidebarCollapsed}
+          onToggle={() => setIsSidebarCollapsed(!isSidebarCollapsed)}
         />
 
         <main className="flex-1 overflow-hidden flex flex-col min-w-0 bg-white" id="main-view-box">

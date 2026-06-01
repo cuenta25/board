@@ -1,4 +1,4 @@
-#!/home/kasm-user/jira/venv/bin/python3
+#!/home/kasm-user/arkanod/board/venv/bin/python3
 import sys
 from rsa.cli import decrypt
 if __name__ == '__main__':

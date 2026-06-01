@@ -9,13 +9,17 @@ interface SidebarProps {
   setActiveTab: (tab: SidebarTab) => void;
   currentUser: User;
   onOpenCreateModal: () => void;
+  isCollapsed: boolean;
+  onToggle: () => void;
 }
 
 export default function Sidebar({
   activeTab,
   setActiveTab,
   currentUser,
-  onOpenCreateModal
+  onOpenCreateModal,
+  isCollapsed,
+  onToggle
 }: SidebarProps) {
   const menuItems = [
     {
@@ -57,45 +61,57 @@ export default function Sidebar({
   ];
 
   return (
-    <aside className="w-64 bg-[#0747A6] text-white flex flex-col h-full shrink-0 select-none pb-4 font-sans border-r border-[#003380]" id="jira-sidebar">
+    <aside 
+      className={`bg-[#0747A6] text-white flex flex-col h-full shrink-0 select-none pb-4 font-sans border-r border-[#003380] transition-all duration-300 ${isCollapsed ? 'w-16' : 'w-64'}`} 
+      id="jira-sidebar"
+    >
       {/* Brand area from AgileFlow design */}
-      <div className="p-5 flex items-center gap-3 border-b border-[#053275]">
-        <div className="w-8 h-8 bg-white rounded flex items-center justify-center">
-          <div className="w-5 h-5 border-t-4 border-l-4 border-[#0747A6]"></div>
-        </div>
-        <div className="flex flex-col">
-          <span className="font-bold text-lg tracking-tight leading-tight">AgileFlow</span>
-          <span className="text-[10px] text-blue-200 tracking-wider uppercase font-semibold leading-none">Jira Workspace</span>
-        </div>
+      <div className={`flex items-center border-b border-[#053275] ${isCollapsed ? 'p-3 justify-center' : 'p-5 gap-3'}`}>
+        <button onClick={onToggle} className="hover:bg-white/10 p-1.5 rounded transition-colors">
+          <div className="w-8 h-8 bg-white rounded flex items-center justify-center">
+            <div className="w-5 h-5 border-t-4 border-l-4 border-[#0747A6]"></div>
+          </div>
+        </button>
+        {!isCollapsed && (
+          <div className="flex flex-col">
+            <span className="font-bold text-lg tracking-tight leading-tight">AgileFlow</span>
+            <span className="text-[10px] text-blue-200 tracking-wider uppercase font-semibold leading-none">Jira Workspace</span>
+          </div>
+        )}
       </div>
 
       {/* Sidebar Navigation */}
-      <div className="flex-1 py-6 px-3 overflow-y-auto">
-        <div className="mb-3 px-3">
-          <p className="text-[10px] font-bold text-blue-200 uppercase tracking-widest leading-none">Vistas del Sistema</p>
-        </div>
+      <div className="flex-1 py-6 overflow-y-auto">
+        {!isCollapsed && (
+          <div className="mb-3 px-3">
+            <p className="text-[10px] font-bold text-blue-200 uppercase tracking-widest leading-none">Vistas del Sistema</p>
+          </div>
+        )}
 
-        <nav className="space-y-1.5Packed">
+        <nav className={`space-y-1.5 ${isCollapsed ? 'px-2' : 'px-3'}`}>
           {menuItems.map((item) => {
             const isActive = activeTab === item.id;
             return (
               <button
                 key={item.id}
                 onClick={() => setActiveTab(item.id)}
-                className={`flex w-full items-center gap-3.5 rounded px-3 py-2.5 text-left transition-all ${
+                className={`flex w-full items-center rounded py-2.5 text-left transition-all ${
                   isActive
                     ? 'bg-white/15 text-white font-semibold border-l-4 border-white'
                     : 'text-blue-100 hover:bg-white/10 hover:text-white border-l-4 border-transparent'
-                }`}
+                } ${isCollapsed ? 'justify-center px-0' : 'gap-3.5 px-3'}`}
                 id={`sidebar-tab-${item.id}`}
+                title={item.label}
               >
                 <div className={`p-1.5 rounded bg-white/10 ${isActive ? 'bg-white/20' : ''}`}>
                   {item.icon}
                 </div>
-                <div className="flex flex-col">
-                  <span className="text-xs font-semibold leading-tight">{item.label}</span>
-                  <span className="text-[10px] text-blue-200/70 font-normal leading-normal">{item.desc}</span>
-                </div>
+                {!isCollapsed && (
+                  <div className="flex flex-col">
+                    <span className="text-xs font-semibold leading-tight">{item.label}</span>
+                    <span className="text-[10px] text-blue-200/70 font-normal leading-normal">{item.desc}</span>
+                  </div>
+                )}
               </button>
             );
           })}
@@ -103,21 +119,23 @@ export default function Sidebar({
       </div>
 
       {/* User Context & Role Guide */}
-      <div className="mx-3 mt-auto">
-        <div className="rounded-lg bg-white/10 border border-white/10 p-3.5">
-          <div className="flex items-center gap-2 mb-2">
-            <ShieldCheck size={14} className="text-blue-200 shrink-0" />
-            <span className="text-[10px] font-bold text-blue-100 uppercase tracking-wider leading-none">Usuario Conectado</span>
+      {!isCollapsed && (
+        <div className="mx-3 mt-auto">
+          <div className="rounded-lg bg-white/10 border border-white/10 p-3.5">
+            <div className="flex items-center gap-2 mb-2">
+              <ShieldCheck size={14} className="text-blue-200 shrink-0" />
+              <span className="text-[10px] font-bold text-blue-100 uppercase tracking-wider leading-none">Usuario Conectado</span>
+            </div>
+            <p className="text-xs font-bold text-white mb-1 truncate">{currentUser.name}</p>
+            <p className="text-[10px] text-blue-100/80 leading-relaxed">
+              {currentUser.role === 'admin' && 'Acceso total. Elige un rol con el selector de arriba para alternar permisos.'}
+              {currentUser.role === 'po' && 'Product Owner. Orientado a meta sprint y priorización de backlog.'}
+              {currentUser.role === 'dev' && 'Developer. Permisos para transicionar estados, tiempos y comentarios.'}
+              {currentUser.role === 'qa' && 'Líder QA. Orientado a reporte de fallos y control de severidades.'}
+            </p>
           </div>
-          <p className="text-xs font-bold text-white mb-1 truncate">{currentUser.name}</p>
-          <p className="text-[10px] text-blue-100/80 leading-relaxed">
-            {currentUser.role === 'admin' && 'Acceso total. Elige un rol con el selector de arriba para alternar permisos.'}
-            {currentUser.role === 'po' && 'Product Owner. Orientado a meta sprint y priorización de backlog.'}
-            {currentUser.role === 'dev' && 'Developer. Permisos para transicionar estados, tiempos y comentarios.'}
-            {currentUser.role === 'qa' && 'Líder QA. Orientado a reporte de fallos y control de severidades.'}
-          </p>
         </div>
-      </div>
+      )}
     </aside>
   );
 }

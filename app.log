@@ -8242,3 +8242,171 @@ FROM issues]
 2026-06-01 00:18:19,753 - jira_clone - INFO - Response: 307
 2026-06-01 00:18:19,814 - jira_clone - INFO - Request: POST http://localhost:8000/api/audit/
 2026-06-01 00:18:19,846 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:34,495 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/auth/login
+2026-06-01 17:59:34,497 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:34,502 - jira_clone - INFO - Request: POST http://localhost:8000/api/auth/login
+2026-06-01 17:59:34,507 - jira_clone - INFO - Login attempt for email: admin@empresa.com
+2026-06-01 17:59:35,061 - jira_clone - INFO - Login successful for email: admin@empresa.com
+2026-06-01 17:59:35,065 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,073 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/auth/me
+2026-06-01 17:59:35,074 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,078 - jira_clone - INFO - Request: GET http://localhost:8000/api/auth/me
+2026-06-01 17:59:35,085 - jira_clone - INFO - Getting current user info for: admin@empresa.com
+2026-06-01 17:59:35,087 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,092 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/users
+2026-06-01 17:59:35,094 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,097 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/projects
+2026-06-01 17:59:35,099 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/sprints
+2026-06-01 17:59:35,100 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/issues
+2026-06-01 17:59:35,101 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/audit
+2026-06-01 17:59:35,103 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,103 - jira_clone - INFO - Request: GET http://localhost:8000/api/users
+2026-06-01 17:59:35,104 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,104 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,105 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,108 - jira_clone - INFO - Response: 307
+2026-06-01 17:59:35,114 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects
+2026-06-01 17:59:35,115 - jira_clone - INFO - Response: 307
+2026-06-01 17:59:35,117 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit
+2026-06-01 17:59:35,119 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues
+2026-06-01 17:59:35,119 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/users/
+2026-06-01 17:59:35,119 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints
+2026-06-01 17:59:35,121 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/projects/
+2026-06-01 17:59:35,121 - jira_clone - INFO - Response: 307
+2026-06-01 17:59:35,125 - jira_clone - INFO - Response: 307
+2026-06-01 17:59:35,126 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,126 - jira_clone - INFO - Response: 307
+2026-06-01 17:59:35,130 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,143 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/audit/
+2026-06-01 17:59:35,144 - jira_clone - INFO - Request: GET http://localhost:8000/api/users/
+2026-06-01 17:59:35,147 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/issues/
+2026-06-01 17:59:35,148 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/sprints/
+2026-06-01 17:59:35,150 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects/
+2026-06-01 17:59:35,151 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,155 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,156 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,168 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit/
+2026-06-01 17:59:35,173 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues/
+2026-06-01 17:59:35,179 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints/
+2026-06-01 17:59:35,196 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,220 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,235 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,236 - jira_clone - INFO - Response: 200
+2026-06-01 17:59:35,271 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:23,551 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/issues/PORTAL-102
+2026-06-01 19:57:23,554 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:23,561 - jira_clone - INFO - Request: PUT http://localhost:8000/api/issues/PORTAL-102
+2026-06-01 19:57:23,578 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:23,583 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/audit
+2026-06-01 19:57:23,583 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:23,587 - jira_clone - INFO - Request: POST http://localhost:8000/api/audit
+2026-06-01 19:57:23,588 - jira_clone - INFO - Response: 307
+2026-06-01 19:57:23,627 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/audit/
+2026-06-01 19:57:23,628 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:23,633 - jira_clone - INFO - Request: POST http://localhost:8000/api/audit/
+2026-06-01 19:57:23,649 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:27,054 - jira_clone - INFO - Request: PUT http://localhost:8000/api/issues/PORTAL-102
+2026-06-01 19:57:27,078 - jira_clone - INFO - Response: 200
+2026-06-01 19:57:27,088 - jira_clone - INFO - Request: POST http://localhost:8000/api/audit
+2026-06-01 19:57:27,089 - jira_clone - INFO - Response: 307
+2026-06-01 19:57:27,129 - jira_clone - INFO - Request: POST http://localhost:8000/api/audit/
+2026-06-01 19:57:27,148 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,522 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/auth/me
+2026-06-01 20:15:57,523 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,526 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/auth/me
+2026-06-01 20:15:57,528 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,535 - jira_clone - INFO - Request: GET http://localhost:8000/api/auth/me
+2026-06-01 20:15:57,540 - jira_clone - INFO - Getting current user info for: admin@empresa.com
+2026-06-01 20:15:57,541 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,544 - jira_clone - INFO - Request: GET http://localhost:8000/api/auth/me
+2026-06-01 20:15:57,549 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/users
+2026-06-01 20:15:57,552 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,553 - jira_clone - INFO - Getting current user info for: admin@empresa.com
+2026-06-01 20:15:57,557 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/projects
+2026-06-01 20:15:57,559 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/sprints
+2026-06-01 20:15:57,560 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/issues
+2026-06-01 20:15:57,561 - jira_clone - INFO - Request: GET http://localhost:8000/api/users
+2026-06-01 20:15:57,562 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/audit
+2026-06-01 20:15:57,563 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,567 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,569 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,570 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,571 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,579 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,589 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/users/
+2026-06-01 20:15:57,591 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints
+2026-06-01 20:15:57,595 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects
+2026-06-01 20:15:57,595 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit
+2026-06-01 20:15:57,596 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues
+2026-06-01 20:15:57,604 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,607 - jira_clone - INFO - Request: GET http://localhost:8000/api/users
+2026-06-01 20:15:57,609 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,610 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,611 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,612 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,618 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,624 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects
+2026-06-01 20:15:57,625 - jira_clone - INFO - Request: GET http://localhost:8000/api/users/
+2026-06-01 20:15:57,628 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/projects/
+2026-06-01 20:15:57,629 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit
+2026-06-01 20:15:57,630 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/audit/
+2026-06-01 20:15:57,630 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints
+2026-06-01 20:15:57,632 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,634 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,636 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,637 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,638 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,648 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues
+2026-06-01 20:15:57,651 - jira_clone - INFO - Response: 307
+2026-06-01 20:15:57,654 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit/
+2026-06-01 20:15:57,655 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/sprints/
+2026-06-01 20:15:57,656 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/issues/
+2026-06-01 20:15:57,657 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/projects/
+2026-06-01 20:15:57,658 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/sprints/
+2026-06-01 20:15:57,661 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,663 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,664 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,665 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,677 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,678 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects/
+2026-06-01 20:15:57,680 - jira_clone - INFO - Request: OPTIONS http://localhost:8000/api/issues/
+2026-06-01 20:15:57,680 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints/
+2026-06-01 20:15:57,681 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues/
+2026-06-01 20:15:57,686 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,689 - jira_clone - INFO - Request: GET http://localhost:8000/api/users/
+2026-06-01 20:15:57,710 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,722 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit/
+2026-06-01 20:15:57,739 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,741 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,750 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,762 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects/
+2026-06-01 20:15:57,771 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints/
+2026-06-01 20:15:57,797 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,802 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,810 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,814 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues/
+2026-06-01 20:15:57,819 - jira_clone - INFO - Response: 200
+2026-06-01 20:15:57,856 - jira_clone - INFO - Response: 200
+2026-06-01 20:19:06,217 - jira_clone - INFO - Request: GET http://localhost:8000/api/auth/me
+2026-06-01 20:19:06,222 - jira_clone - INFO - Getting current user info for: admin@empresa.com
+2026-06-01 20:19:06,224 - jira_clone - INFO - Response: 200
+2026-06-01 20:19:06,233 - jira_clone - INFO - Request: GET http://localhost:8000/api/users
+2026-06-01 20:19:06,236 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects
+2026-06-01 20:19:06,236 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints
+2026-06-01 20:19:06,236 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues
+2026-06-01 20:19:06,237 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit
+2026-06-01 20:19:06,237 - jira_clone - INFO - Response: 307
+2026-06-01 20:19:06,240 - jira_clone - INFO - Response: 307
+2026-06-01 20:19:06,241 - jira_clone - INFO - Response: 307
+2026-06-01 20:19:06,241 - jira_clone - INFO - Response: 307
+2026-06-01 20:19:06,242 - jira_clone - INFO - Response: 307
+2026-06-01 20:19:06,245 - jira_clone - INFO - Request: GET http://localhost:8000/api/users/
+2026-06-01 20:19:06,248 - jira_clone - INFO - Request: GET http://localhost:8000/api/projects/
+2026-06-01 20:19:06,252 - jira_clone - INFO - Request: GET http://localhost:8000/api/audit/
+2026-06-01 20:19:06,253 - jira_clone - INFO - Request: GET http://localhost:8000/api/sprints/
+2026-06-01 20:19:06,254 - jira_clone - INFO - Request: GET http://localhost:8000/api/issues/
+2026-06-01 20:19:06,280 - jira_clone - INFO - Response: 200
+2026-06-01 20:19:06,283 - jira_clone - INFO - Response: 200
+2026-06-01 20:19:06,292 - jira_clone - INFO - Response: 200
+2026-06-01 20:19:06,297 - jira_clone - INFO - Response: 200
+2026-06-01 20:19:06,321 - jira_clone - INFO - Response: 200
