@@ -1,0 +1,69 @@
+================================================
+   JIRA CLONE - SETUP GUIDE FOR WINDOWS
+================================================
+
+PREREQUISITES (install first):
+- Python 3.9 or newer: https://www.python.org/downloads/
+- Node.js LTS: https://nodejs.org/
+
+================================================
+STEP 1: CREATE VIRTUAL ENVIRONMENT
+================================================
+Open Command Prompt in project folder and run:
+python -m venv venv
+
+================================================
+STEP 2: ACTIVATE VIRTUAL ENVIRONMENT
+================================================
+venv\Scripts\activate
+
+(You should see (venv) at the beginning of the prompt)
+
+================================================
+STEP 3: INSTALL PYTHON DEPENDENCIES
+================================================
+pip install -r requirements.txt
+
+================================================
+STEP 4: INSTALL FRONTEND DEPENDENCIES
+================================================
+cd frontend
+npm install
+cd ..
+
+================================================
+STEP 5: INITIALIZE DATABASE
+================================================
+python -m backend.init_db
+
+================================================
+STEP 6: START THE APPLICATION
+================================================
+
+Option A: Use the startup script (recommended)
+startup.bat
+
+Option B: Start manually in two separate terminals:
+
+Terminal 1 (Backend):
+venv\Scripts\activate
+uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+
+Terminal 2 (Frontend):
+cd frontend
+npm run dev
+
+================================================
+CREDENTIALS
+================================================
+Admin:     admin@empresa.com / admin123
+PO:        sofia.po@empresa.com / password123
+Developer: mateo.dev@empresa.com / password123
+QA:        valeria.qa@empresa.com / password123
+
+================================================
+URLs
+================================================
+Backend API:  http://localhost:8000
+API Docs:     http://localhost:8000/docs
+Frontend:     http://localhost:3000

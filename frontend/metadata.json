@@ -1,0 +1,6 @@
+{
+  "name": "Jira Agile Board",
+  "description": "Un clon interactivo de Jira con tableros Kanban, gestión de sprints agiles, seguimiento de errores detallado, soporte multiusuario con cambio de roles instantáneo y panel de administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
